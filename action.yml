@@ -1,0 +1,12 @@
+name: 'Repo Health Check'
+description: 'Check repo hygiene with repohealth'
+inputs:
+  path:
+    description: 'Path to check'
+    required: false
+    default: '.'
+runs:
+  using: 'composite'
+  steps:
+    - run: pip install -e . && repohealth ${{ inputs.path }}
+      shell: bash
