@@ -1,8 +1,14 @@
 # repohealth
 
-check github repo hygiene. run it against any repo and get a report on what's missing.
+<p align="left">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776ab">
+  <img alt="Category" src="https://img.shields.io/badge/CLI-Repo%20Hygiene%20Auditor-2ea44f">
+  <img alt="Output" src="https://img.shields.io/badge/output-CLI%20%7C%20JSON-8b949e">
+</p>
 
-## install
+GitHub repository hygiene auditor CLI in Python. Checks README, license, CI workflows, contributing guide, issue templates, `.gitignore`, and changelog, emitting human-readable or JSON reports.
+
+## Installation
 
 ```bash
 pip install -e .
